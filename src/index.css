@@ -1,10 +1,3 @@
-Step 1: Install the Amplify libraries
-Step 2: Style the App UI
-Update the Notes UI
-
-On your local machine, navigate to the notesapp/src/index.css file, and update it with the following code to set the style of the Notes UI. Then, save the file.
-
-
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -38,6 +31,3 @@ On your local machine, navigate to the notesapp/src/index.css file, and update i
 .box:nth-child(3n + 3) {
   grid-column: 3;
 }
-File directory structure of a "notesapp" project, with "App.jsx" highlighted in the "src" folder.
-
-Step 3: Implement the UI flow for Notes feature
